@@ -128,7 +128,7 @@ if (window.Swiper) new Swiper('.wish-swiper', {
 });
 
 /* ===== 9. Kirim wish ke WhatsApp ===== */
-const WA_NUMBER = '628XXXXXXXXXX'; // <-- GANTI dengan nomor WA-mu: format internasional, tanpa +, spasi, atau 0 di depan (contoh: 6281234567890)
+const WA_NUMBER = '62895353012920'; // <-- GANTI dengan nomor WA-mu: format internasional, tanpa +, spasi, atau 0 di depan (contoh: 6281234567890)
 document.getElementById('sendWish').addEventListener('click', () => {
   const text = document.getElementById('wishText').value.trim();
   const msg = document.getElementById('wishMsg');
