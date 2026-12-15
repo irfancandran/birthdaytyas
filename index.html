@@ -8,9 +8,24 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Homemade+Apple&family=Cedarville+Cursive&family=Great+Vibes&family=Caveat:wght@500;700&family=Special+Elite&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
-<body>
+<body class="locked">
+
+<!-- Layar pembuka: ketuk untuk membuka + musik otomatis main (browser butuh 1x ketukan) -->
+<div class="gate" id="gate">
+  <button class="gate-btn" id="gateBtn" type="button" aria-label="Ketuk untuk membuka">
+    <span class="gate-heart">
+      <span class="photo-clip gate-fill"><span class="gate-text">
+        <span class="script g1">Ketuk untuk membuka</span>
+        <span class="typewriter g2">&#9835; nyalakan suaranya ya</span>
+      </span></span>
+      <img class="frame" src="img/frame-love.png" alt="">
+    </span>
+  </button>
+</div>
+<noscript><style>#gate{display:none}body.locked{overflow:auto}body.locked #hero *{animation-play-state:running!important}</style></noscript>
+
 
 <!-- Simbol SVG: mawar & bintang (dipakai ulang) -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -38,8 +53,8 @@
     <div class="photo-clip"><span>Foto cover<br>img/cover.jpg</span><img src="img/cover.jpg" alt="Foto kita" onerror="this.remove()"></div>
     <img class="frame" src="img/frame-love.png" alt="">
     <!-- foto kecil di pojok (opsional): ganti dengan <img src="img/mini1.jpg" alt=""> -->
-    <img class="mini hm1" src="img/mini1.jpg" alt="">
-    <img class="mini hm2" src="img/mini2.jpg" alt="">
+    <div class="mini hm1 ph">Foto</div>
+    <div class="mini hm2 ph">Foto</div>
     <div class="hero-text">
       <p class="serif-it">The Best Part of Every Year Since 2021</p>
       <h1 class="script">Selamat Ulang Tahun, Sayang</h1>
@@ -307,6 +322,6 @@
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js"></script>
-<script src="script.js"></script>
+<script src="script.js?v=3"></script>
 </body>
 </html>
