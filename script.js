@@ -1,3 +1,22 @@
+/* ===== 0. Layar pembuka: ketuk -> cover mulai + musik main ===== */
+(function () {
+  const gate = document.getElementById('gate'), btn = document.getElementById('gateBtn');
+  if (!gate) return;
+  let opened = false;
+  function open() {
+    if (opened) return; opened = true;
+    document.body.classList.remove('locked');          // animasi bunga di cover mulai
+    gate.classList.add('open');
+    const a = document.getElementById('audio');
+    if (a) a.play().catch(() => {});                    // diizinkan browser karena ini hasil ketukan
+    window.scrollTo(0, 0);
+    setTimeout(() => { gate.hidden = true; }, 900);
+  }
+  gate.addEventListener('click', open);
+  btn.addEventListener('click', open);
+  btn.focus({ preventScroll: true });
+})();
+
 /* ===== 1. Bunga mekar di hero (PNG transparan di img/flower1..6.png) ===== */
 (function () {
   const wrap = document.getElementById('roses');
