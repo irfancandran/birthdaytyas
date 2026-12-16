@@ -46,9 +46,9 @@ document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 // start & end = bagian lagu yang diputar (opsional). Boleh angka detik (45) atau teks menit:detik ('0:45').
 // Kosongkan/hapus start & end untuk memutar lagu penuh.
 const tracks = [
-  { title: 'Soft Spot', artist: 'Keshi', src: 'audio/lagu1.mp3', cover: 'img/lagu1.jpg', start: '0:54', end: '1:30' },
-  { title: 'Judul Lagu 2', artist: 'Nama Artis', src: 'audio/lagu2.mp3', cover: 'img/lagu2.jpg', start: 30, end: 90 },
-  { title: 'Judul Lagu 3', artist: 'Nama Artis', src: 'audio/lagu3.mp3', cover: 'img/lagu3.jpg' }
+  { title: 'Soft Spot', artist: 'Keshi', src: 'audio/lagu1.mp3', cover: 'img/lagu1.jpg' },
+  { title: 'Daylight', artist: 'Taylor Swift', src: 'audio/lagu2.mp3', cover: 'img/lagu2.jpg', start: 25 },
+  { title: 'Immortal Love Song', artist: 'Maha Dewa', src: 'audio/lagu3.mp3', cover: 'img/lagu3.jpg', start: 66 }
 ];
 (function () {
   const a = document.getElementById('audio'), vinyl = document.getElementById('vinyl'),
